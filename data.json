@@ -1,12 +1,12 @@
 {
-  "temp": 12.1,
-  "wind": 10.5,
-  "direction": 71.0,
+  "temp": 13.6,
+  "wind": 9.4,
+  "direction": 307.0,
   "is_day": false,
   "status": "OK",
   "trend": "Stable",
-  "score": 29,
+  "score": 31,
   "anomaly": "",
-  "updated": "2026-12-03T14:06:47Z",
-  "sha256": "8be84549e82a7b63"
+  "updated": "2026-12-04T09:22:39Z",
+  "sha256": "c22e61d8a0819ffc"
 }
