@@ -1,5 +1,4 @@
 timestamp,temp,wind,status,trend,score
-2026-10-31T20:46,22.7,5.9,WARM,Rising,48,
 2026-11-01T03:12,18.0,5.7,OK,Falling,38,
 2026-11-01T12:17,15.9,2.6,OK,Falling,33,
 2026-11-01T21:28,21.4,19.7,WARM,Rising,52,
@@ -99,3 +98,4 @@ timestamp,temp,wind,status,trend,score
 2026-12-17T12:03,11.1,12.4,OK,Falling,28,
 2026-12-17T21:37,24.1,5.0,WARM,Rising,50,ANOMALY
 2026-12-18T03:10,15.7,6.2,OK,Falling,34,
+2026-12-18T11:45,11.6,11.4,OK,Falling,28,
